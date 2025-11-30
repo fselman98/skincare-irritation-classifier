@@ -7,6 +7,7 @@ Florencia Selman
 --------------------------------
 
 📌 Project Overview
+-------------------------------
 
 Many skincare users struggle to interpret long, complex ingredient lists. This project uses machine learning and ingredient-level hazard analysis to automate irritation classification.
 
@@ -40,14 +41,19 @@ Frequency + hazard ranking analysis
 
 
 ⚙️ Methods
+------------------------------------------------------------------------
 1. Text Cleaning
 
 Ingredient lists were cleaned by removing:
 
 Brand names
+
 URLs
+
 Marketing language
+
 Numbers and punctuation
+
 Whitespace redundancy
 
 2. Labeling
@@ -71,6 +77,7 @@ A custom dictionary of irritants (fragrance, alcohol denat, essential oils, citr
 ------------------------------------------------------------------------------
 
 📊 Key Results
+-------------------------------------------------------------------------
 
 The model correctly identifies most irritating products.
 
@@ -79,23 +86,31 @@ False positives were more common than false negatives (safer for skincare).
 Most common irritants across the dataset:
 
 Phenoxyethanol
+
 Fragrance
+
 Linalool
+
 Limonene
+
 Citronellol
 
 Highest hazard scores:
+
 Alcohol denat, citral, menthol, essential oils
------------------------------------------------------------------------------
+
 
 🚀 Future Work
+---------------------------------------------------------------------
 
 Add more ingredient hazard references
+
 Include concentration-level information
+
 Build a small web app where users can paste ingredient lists
-----------------------------------------------------------------------------
 
 📫 Contact
+---------------------------------------------------------
 
 Florencia Selman
 Email: fselman2020@fau.edu
